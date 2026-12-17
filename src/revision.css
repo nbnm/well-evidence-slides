@@ -1,0 +1,62 @@
+/* Review one file, then return to its folder. */
+.repo-strip,.repo-strip>div,.repeat{display:flex;align-items:center}
+.repo-strip{margin:4.3vh 0 5.2vh;gap:4vw;font-size:var(--body);border-bottom:1px solid var(--line);padding-bottom:3.6vh}
+.repo-strip>div,.repeat{gap:.55em;letter-spacing:-.027em}
+.repo-strip img,.locations img{width:1.35em;height:1.35em}
+.review-flow{font-size:var(--body)}
+.review-flow ol{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);margin:0;padding:0}
+.review-flow li{display:grid;position:relative;justify-items:center;gap:.34em;font-size:.96em}
+.review-flow li+li:before{content:"";position:absolute;top:.8em;left:-22%;width:44%;height:1px;background:#858eae}
+.review-flow li+li:after,.file-loop:before{content:"";position:absolute;width:.32em;height:.32em;border-top:1.5px solid;border-right:1.5px solid}
+.review-flow li+li:after{left:20%;top:.65em;transform:rotate(45deg);color:#858eae}
+.review-flow svg{width:1.6em;height:1.6em;color:var(--blue);stroke-width:1.6;margin-bottom:.17em}
+.review-flow b{letter-spacing:-.03em;font-weight:540}
+.review-flow li span{font-size:.77em;color:var(--muted)}
+.file-loop{position:relative;display:flex;justify-content:center;align-items:flex-end;margin:.6em 12.5% 0 37.5%;height:1.55em;border:1.5px solid #9486e8;border-top:0;border-radius:0 0 .48em .48em;color:var(--lilac)}
+.file-loop span{font-size:.8em;transform:translateY(48%);padding:0 .8em;background:#0b0e18}
+.file-loop:before{top:0;left:-.21em;transform:rotate(-45deg)}
+.repeat{font-size:var(--body);color:var(--lilac);justify-content:center;margin-top:5.8vh}
+.repeat svg{width:1.2em;height:1.2em}
+.timeline .timeline-view{display:block;width:100%;max-width:min(100%,134vh);cursor:zoom-in}
+.foot-action{justify-content:flex-end}
+.gantt{font-size:clamp(17px,min(1.74vw,2.95vh),34px);margin:3vh 0 2.6vh;letter-spacing:-.02em}
+.gantt [role=row]{display:grid;grid-template-columns:34% repeat(8,1fr);align-items:center;border-bottom:1px solid var(--line)}
+.gantt .week-top{font-size:.8em;color:var(--muted);padding-bottom:.75em;text-align:center}
+.week-top b{text-align:right;padding-right:1em;font-weight:420}
+.activity>div:first-child{padding:.39em .6em .39em 0;line-height:1.29}
+.activity b,.activity small{display:block;font-weight:520}
+.activity small{font-size:.77em;color:var(--muted);font-weight:400;letter-spacing:-.01em}
+.tracks{align-self:stretch;grid-column:2/-1;display:grid;grid-template-columns:repeat(8,1fr);align-items:center;background:linear-gradient(to right,#33374b 1px,transparent 1px) repeat-x 0 0 / 12.5% 100%;border-right:1px solid #33374b}
+.tracks i{display:block;margin-inline:.25em;border-radius:.2em;height:.86em;background:#9187fb;transform-origin:left}
+.activity:nth-child(2) i,.activity:nth-child(3) i{background:#95cde7}
+.activity:nth-child(5) i{background:#b7a4ff}
+.activity:last-child i{background:#b2d9c8}
+.rollout p,.pilot.action .action-note{font-size:clamp(17px,min(1.8vw,2.9vh),34px);line-height:1.37;letter-spacing:-.023em;color:var(--lilac)}
+.rollout h1{font-size:clamp(32px,min(4.15vw,7vh),92px)}
+@media(prefers-reduced-motion:no-preference){
+ .tracks i{animation:extend-bar .65s cubic-bezier(.19,.72,.22,1) both}
+ @keyframes extend-bar{from{transform:scaleX(0)}}
+}
+@media (max-width:700px){
+ .today h1{font-size:clamp(28px,7.6vw,43px)}
+ .repo-strip{font-size:14px;gap:0;justify-content:space-between;margin:4vh 0 3vh;padding-bottom:3vh}
+ .repo-strip>div{flex-direction:column}
+ .repo-strip img{width:1.8em;height:1.8em}
+ .review-flow ol{grid-template-columns:1fr;gap:1.1em}
+ .review-flow li{grid-template-columns:2em 1fr;justify-items:start;gap:.05em .55em;margin-left:.4em}
+ .review-flow li svg{grid-row:1/3;align-self:center}
+ .review-flow li+li:before{left:.8em;width:1px;top:-1em;height:.85em}
+ .review-flow li+li:after{left:.66em;top:-.53em;transform:rotate(135deg)}
+ .review-flow{position:relative}
+ .file-loop{position:absolute;inset:33% 8% 8% auto;height:auto;width:11%;border:1px solid #9187fb;border-left:0;border-radius:0 .5em .5em 0;margin:0}
+ .file-loop span{position:absolute;top:50%;right:0;transform:translate(50%,-50%) rotate(90deg);white-space:nowrap;padding-inline:.4em}
+ .file-loop:before{left:0;top:-.21em;transform:rotate(-135deg)}
+ .repeat{margin-top:4vh}
+ .gantt{font-size:15px;margin:3vh 0}
+ .gantt [role=row]{grid-template-columns:43% repeat(8,1fr)}
+ .activity>div:first-child{padding:.6em .4em .6em 0}
+ .activity small{margin-top:.18em}
+ .tracks i{margin-inline:1px}
+ .rollout p{font-size:16px}
+ .timeline .timeline-view{margin-top:4vh}
+}

@@ -1,0 +1,71 @@
+.prod-layout{display:grid;align-items:center;font-size:var(--body)}
+.foot-action>span{display:flex;align-items:center;gap:.54em}
+.foot-action svg{width:1.1em;height:1.1em;color:var(--lilac);flex:none}
+.prod-layout{grid-template-columns:30% 1fr;gap:4%;margin-block:var(--gap)}
+.metric strong{display:block;font-weight:560;font-size:clamp(74px,min(9vw,15vh),198px);letter-spacing:-.065em;line-height:1.14;margin:.09em 0 .16em;color:var(--lilac)}
+.metric p,.daily p{font-size:.86em;color:var(--muted);max-width:26ch}
+.change-chart{font-variant-numeric:tabular-nums}
+.rates{display:grid;grid-template-columns:1.65fr .87fr .87fr .8fr;align-items:center;text-align:right;font-size:.9em;padding:.95em 0;border-bottom:1px solid var(--line)}
+.rates>*:first-child{text-align:left}
+.rates:nth-child(2) b{color:var(--lilac)}
+.rates:first-child{color:var(--muted);font-size:var(--small);padding-top:0}
+.rates b,.rates strong{font-weight:550;letter-spacing:-.025em}
+.rates strong{font-size:1.15em}
+.rates .fall{color:#c6baff}.rates .flat{color:var(--blue)}.rates .rise{color:#86dfc5}
+.daily .rates{grid-template-columns:1fr 1fr 1fr;padding-block:.54em}
+.daily p{margin-top:1em;max-width:none;font-size:var(--small)}
+.daily .rates b{color:inherit}
+.event{background:#23213b;color:#e0daff}
+.foot-action,.arch-note{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.55em 1.1em;color:var(--muted);font-size:var(--small)}
+/* Approved inputs and available channels */
+.architecture h1{font-size:clamp(32px,min(3.88vw,6.9vh),90px)}
+.architecture .flow{grid-template-columns:1.25fr .38fr minmax(0,4.15fr) .36fr 1.08fr;gap:0}
+.channels,.locations{display:grid;gap:1.3em;font-size:clamp(16px,min(1.5vw,2.95vh),34px);font-weight:520;color:#d7d9ed;letter-spacing:-.025em}
+.locations small,.channels small{font-size:.79em;font-weight:400;color:var(--muted);line-height:1.35}
+.locations>div,.channels a,.channels>div{display:flex;align-items:center;gap:.48em;font-size:inherit;font-weight:inherit}
+.channels>div{position:relative}
+.channels small{position:absolute;top:108%;left:2em}
+.channels svg,.channels img{width:1.25em;height:1.25em;color:var(--blue)}
+.locations small{max-width:21ch}
+.arch-note{margin-top:3.4vh}
+.arch-note p{max-width:70%}
+.features .intro{font-size:var(--body);color:var(--muted);margin-top:.8em}
+.features .feature-rows{margin-top:4vh}
+.features .feature-rows>div{padding-block:2.1vh;grid-template-columns:auto 29% 1fr}
+.features .subtle{margin-top:.85em}
+@media(min-width:851px){
+  .inbound{margin-top:-2em}
+  .architecture .flow h2{font-size:clamp(16px,min(1.6vw,2.9vh),36px)}
+  .architecture .flow .agent h2{font-size:clamp(18px,min(1.8vw,3.2vh),40px)}
+  .architecture .platform{padding:1.7vw}
+  .architecture .sources{gap:.85em}
+}
+@media(max-width:850px){
+ .prod-layout{grid-template-columns:1fr;gap:1.2rem;margin-block:1.2rem}
+  .metric strong{font-size:clamp(52px,10vw,72px);margin-block:0}
+  .metric p{max-width:none}
+  .rates{padding:.78em 0}
+  .rates:first-child{font-size:.8em}
+  .architecture .flow{grid-template-columns:1fr}
+  .architecture .locations,.architecture .channels{display:flex;justify-content:center;flex-wrap:wrap;gap:.8em 1.3em;padding:0;font-size:16px}
+  .architecture .locations small{text-align:center;max-width:none;width:100%}
+  .architecture .channels{padding-bottom:1.5em}
+  .arch-note{margin-top:1.1em}
+  .arch-note p{max-width:100%}
+  .features .feature-rows>div{grid-template-columns:auto 1fr;gap:.3em .9em;padding-block:.8em}
+  .features .feature-rows p{grid-column:2}
+  .features .feature-rows{margin-top:1.2rem}
+  .pilot-steps>div{padding-top:.9em}
+}
+@media(max-width:560px){
+  .features .feature-rows>div{padding-block:.64em}
+  .features .intro{margin-top:.55em}
+  .rates{font-size:15px;grid-template-columns:1.25fr 1fr 1fr .8fr;gap:.3em}
+  .daily .rates{grid-template-columns:1fr 1fr 1fr}
+  .rates:first-child{font-size:13px}
+  .architecture .locations,.architecture .channels{font-size:14px;gap:.48em .74em}
+  .architecture .locations svg,.architecture .channels img,.architecture .channels svg{display:none}
+  .arch-note{margin-top:.5em}
+  .architecture .flow{margin-top:1em}
+  .contents nav button{padding-block:.55rem}
+}
